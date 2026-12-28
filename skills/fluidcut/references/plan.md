@@ -47,6 +47,6 @@ Any idea can also have `at`, the second the key word lands. Left out, it lands w
 6. What you ask the viewer to do ("comment CHANNEL") is the last idea and holds at least 2 seconds. If the speaker goes on after it, keep going: give each later sentence its own idea, and end on the last word they say. Offer to cut what comes after it, never cut it without asking.
 7. Go back to the speaker between cards. No more than two cards in a row, and at least half of a reel shows the face.
 8. A card needs a reason: a number gets `number`, a list gets `steps`, two sides get `compare`, a claim about a page gets `screen` with that page.
-9. Show the real thing when it exists: the website, the app, the post. A stock picture is the last choice.
+9. Use a supplied recording of the website, app or post. Only access online sources requested by the user.
 
 The plan is checked before anything is drawn. A wrong field stops the run and names the idea. A line that starts with `look at this` is a warning: read it and decide.
