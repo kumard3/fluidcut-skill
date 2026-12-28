@@ -1,0 +1,52 @@
+# FluidCut
+
+Give your coding agent a folder with a talking video. FluidCut cuts pauses and repeated lines, then lets you check the captions before you render the MP4.
+
+[Watch the 37-second demo](https://x.com/kumard_3/status/2137613945762636182) · [Ask a question](https://www.reddit.com/r/fluidcut/)
+
+## Try your first edit
+
+On a Mac, install Node.js 20 or newer and FFmpeg. Leave about 1 GB free. The first run downloads speech models and may download a browser.
+
+Install the skill from a terminal if you haven't already added the plugin.
+
+```sh
+npx -y fluidcut install
+```
+
+Open Claude Code or Codex in the folder with your recording. Replace `take.mp4` with the filename of your video.
+
+> Edit take.mp4 in Headline. Show me the plan before you render.
+
+Check which lines were cut and where the captions sit. Try a revision like “Keep the pause before the last line” or “Use Quiet instead.” Approve the plan to render locally.
+
+## Install from GitHub
+
+If you already installed with npm above, skip this section. To use the Skills CLI instead, run this in your project.
+
+```sh
+npx skills add kumard3/fluidcut-skill --skill fluidcut
+```
+
+In Claude Code, you can also install the plugin from this repository.
+
+```text
+/plugin install fluidcut --marketplace kumard3/fluidcut-skill
+```
+
+For the Codex CLI, add the repository as a plugin marketplace and install FluidCut.
+
+```sh
+codex plugin marketplace add kumard3/fluidcut-skill
+codex plugin add fluidcut@fluidcut-tools
+```
+
+## What runs where
+
+This skill uses the [FluidCut npm package](https://www.npmjs.com/package/fluidcut). The cut and render run on your computer. Your coding agent may process transcripts and preview frames according to its own settings. For sensitive footage, check your agent's data settings first.
+
+Cutting, captions and three looks are free with the skill. Try Headline, Street or Quiet. The optional $7 one-time pack opens 31 looks in total and 175 effects. Your coding agent may have separate usage limits or fees. The hosted FluidCut editor uses separate credits.
+
+[Compare looks](https://fluidcut.app/skills) · [Claude Code setup](https://fluidcut.app/skills/setup/claude-code) · [Codex setup](https://fluidcut.app/skills/setup/codex)
+
+Kumar

@@ -1,0 +1,21 @@
+{
+  "name": "fluidcut-tools",
+  "interface": {
+    "displayName": "FluidCut"
+  },
+  "plugins": [
+    {
+      "name": "fluidcut",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/kumard3/fluidcut-skill.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

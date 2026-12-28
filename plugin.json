@@ -1,0 +1,24 @@
+{
+  "name": "fluidcut",
+  "version": "0.3.1",
+  "description": "Cut pauses and retakes from a video, preview the captions and render an MP4 on your Mac.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "FluidCut",
+        "shortDescription": "Edit a local video with a prompt",
+        "longDescription": "Cut pauses and retakes from a video, preview the captions and render an MP4 on your Mac.",
+        "developerName": "Kumar",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://fluidcut.app/skills",
+        "defaultPrompt": [
+          "Edit take.mp4 in Headline and show me the plan first."
+        ]
+      }
+    }
+  }
+}

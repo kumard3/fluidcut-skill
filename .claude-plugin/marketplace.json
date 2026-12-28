@@ -1,0 +1,16 @@
+{
+  "name": "fluidcut-tools",
+  "owner": {
+    "name": "Kumar"
+  },
+  "plugins": [
+    {
+      "name": "fluidcut",
+      "source": "./",
+      "description": "Cut pauses and retakes from a video, preview the captions and render an MP4 on your Mac."
+    }
+  ],
+  "metadata": {
+    "description": "Local video editing in Claude Code with the FluidCut skill."
+  }
+}
