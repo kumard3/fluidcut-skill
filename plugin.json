@@ -18,7 +18,8 @@
         "defaultPrompt": [
           "Edit take.mp4 in Headline and show me the plan first."
         ]
-      }
+      },
+      "requires_local_executor": true
     }
   }
 }
