@@ -1,6 +1,6 @@
 {
   "name": "fluidcut",
-  "version": "0.3.1",
+  "version": "0.3.3",
   "description": "Cut pauses and retakes from a video, preview the captions and render an MP4 on your Mac.",
   "extensions": {
     "com.openai": {

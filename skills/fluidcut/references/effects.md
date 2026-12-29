@@ -1,6 +1,6 @@
 # Single effects
 
-One effect on one moment: `npx -y fluidcut <effect> take.mp4 --text "WORD" --at 2.4 --for 3`. The rest of the take stays as it is. For a whole edit use a look, not a pile of effects. All of them are in the paid pack.
+One effect on one moment: `npx -y fluidcut <effect> take.mp4 --text "WORD" --at 2.4 --for 3`. The rest of the take stays as it is. For a whole edit use a look, not a pile of effects. The ones marked free work for everybody, the others are in the paid pack.
 
 The same settings work on all of them: `--text`, `--at`, `--for`, `--from`, `--color`, `--size` (0.3 to 2.5), `--place` (up, down, left, right or "x,y"), `--strength` (calm, normal, wild) and `--font`. Draw one frame first with `--still 2.6`.
 
@@ -11,22 +11,22 @@ The same settings work on all of them: `--text`, `--at`, `--for`, `--from`, `--c
 - `neon-sign`: A real neon tube sign flickers on behind your head and lights up the wall and you
 - `burning-word`: Huge letters catch fire behind your head, flames climbing off the tops and lighting you up
 - `giant-drop`: Giant tall letters slam down one by one behind you, shake the frame, then topple like dominoes
-- `echo-outline`: Your word stacks up behind your head in rolling outline echoes, one solid
+- `echo-outline` (free): Your word stacks up behind your head in rolling outline echoes, one solid
 - `knockout-slab`: A solid colour slab slams in behind you with the word cut out of it and your footage moving inside the letters
-- `marquee-wall`: A tilted wall of giant running type behind you, with one row lighting up on your word
-- `wall-ink`: A wide wet brush paints your word on the wall behind you, stroke by stroke, and the paint drips
+- `marquee-wall` (free): A tilted wall of giant running type behind you, with one row lighting up on your word
+- `wall-ink` (free): A wide wet brush paints your word on the wall behind you, stroke by stroke, and the paint drips
 - `glass-word`: Thick glass letters turn into place behind your head over a soft, richly lit room
-- `split-flap`: An airport split-flap board behind your head clatters through the letters and lands on your word
+- `split-flap` (free): An airport split-flap board behind your head clatters through the letters and lands on your word
 - `led-wall`: A curved LED wall behind you scrolls your words in big dots, then fills with the key word and pulses
 
 ## Captions
 
 - `orbit-captions`: Every word you say swings past your chest, then flies round behind your head
 - `stack-captions`: Every phrase locks into a huge type poster around your head, script mixed with tall heavy letters
-- `marker-captions`: Your words get handwritten in marker as you speak, with circles, underlines and arrows on the big ones
+- `marker-captions` (free): Your words get handwritten in marker as you speak, with circles, underlines and arrows on the big ones
 - `smoke-captions`: Each word lands huge and solid, then blows apart into smoke and embers behind your head
-- `fill-captions`: Giant tall letters stand behind you and flood with colour exactly as you say each word
-- `side-captions`: Captions float in the air by your head, follow you with a springy lag and stack as you talk
+- `fill-captions` (free): Giant tall letters stand behind you and flood with colour exactly as you say each word
+- `side-captions` (free): Captions float in the air by your head, follow you with a springy lag and stack as you talk
 - `crt-captions`: An old green terminal glows around you and types every word in chunky phosphor letters
 
 ## Objects around you
@@ -37,7 +37,7 @@ The same settings work on all of them: `--text`, `--at`, `--for`, `--from`, `--c
 - `glass-cards`: Frosted glass controls spring out from behind your shoulders and keep working while you talk
 - `phone-spread`: Seven phones fan out behind your shoulders, each playing a different moment, then the middle one rises forward
 - `growth-line`: A thick glowing chart line climbs behind you, crosses your shoulder and shoots off the top with a counting number
-- `photo-drop`: Instant photos of your clip get pinned on a cork wall behind you and joined with red string, your word handwritten on the last
+- `photo-drop` (free): Instant photos of your clip get pinned on a cork wall behind you and joined with red string, your word handwritten on the last
 - `front-page`: Torn newspaper headlines made from your words slam on the wall behind you, your word marked in highlighter
 - `comment-rise`: Chat bubbles made from your words float up past you in depth with hearts, then one pops to the front with your word
 - `cursor-swarm`: Hundreds of mouse cursors swarm in, swirl around you like fish, then snap together to spell your word
@@ -46,17 +46,17 @@ The same settings work on all of them: `--text`, `--at`, `--for`, `--from`, `--c
 ## Whole-frame looks
 
 - `outline-run`: A hot line of light traces your outline, stays lit like a neon tube and sends rings of light out behind you
-- `clone-trail`: Flat colour copies of you fan out behind you on every move and snap back on the beat
-- `step-out`: A clean border closes in one notch on every word, and you stay whole and step out over the top of it
-- `halftone-pop`: Your room turns into a moving two-ink halftone print and dots burst from your head on the key word
-- `paper-cutout`: You become a torn paper cut-out moving at 8 frames a second over a collage that shifts and rips
+- `clone-trail` (free): Flat colour copies of you fan out behind you on every move and snap back on the beat
+- `step-out` (free): A clean border closes in one notch on every word, and you stay whole and step out over the top of it
+- `halftone-pop` (free): Your room turns into a moving two-ink halftone print and dots burst from your head on the key word
+- `paper-cutout` (free): You become a torn paper cut-out moving at 8 frames a second over a collage that shifts and rips
 - `studio-swap`: Your room becomes a designed studio set that wipes to a new colour on every phrase
 - `freeze-card`: The video freezes on your key word, you get a sticker outline and a giant name card slams in
 - `tape-rewind`: The tape stops, rewinds with tracking noise and a REW counter, then slams back into a clean picture on your key word
 - `magazine-cover`: The shot snaps into a finished magazine cover with your word as the masthead, then tilts in 3D and drops back to live
 - `ink-reveal`: A new lit world spreads over your raw shot like ink in water, starting at you and flowing outwards
 - `glass-shatter`: On your key word the picture cracks and breaks like glass, shards fly at you and a new lit world is behind
-- `spot-color`: The world drains to hard black and white, then one colour sweeps back in as light bars that wrap around you
+- `spot-color` (free): The world drains to hard black and white, then one colour sweeps back in as light bars that wrap around you
 - `tunnel-frames`: The picture opens into an endless spinning tunnel of its own past frames while you stand in front
 - `punch-zoom`: Every strong word punches the camera into a new angle with speed blur, colour split, shake and a bold shape behind you
 
@@ -65,7 +65,7 @@ The same settings work on all of them: `--text`, `--at`, `--for`, `--from`, `--c
 - `notebook`: The wall turns into a ruled notebook page, a pencil writes your words and doodles round them, and you are a photo taped to the page
 - `tick-list`: A big paper checklist rises behind you, each line gets a hand drawn tick and the last one a rubber stamp
 - `versus-split`: The frame splits into two colour worlds with a huge word in each, VS crashes in between, then one side shoves the other out
-- `number-slam`: Your number spins up on giant counter wheels behind your head and slams to a stop with a shock wave
+- `number-slam` (free): Your number spins up on giant counter wheels behind your head and slams to a stop with a shock wave
 - `podium`: Three solid blocks rise behind you ranked 3, 2 and 1, and the winner drops in last with light and confetti
 - `comment-ask`: An end card: a wall of your own clips builds behind you, your word is typed into a big comment box and sent
 - `search-bar`: A giant search field drops in, your words type themselves, you pick a suggestion and result cards fly out behind you
@@ -73,11 +73,11 @@ The same settings work on all of them: `--text`, `--at`, `--for`, `--from`, `--c
 - `quote-press`: Metal type slides together, inks and stamps your key sentence onto thick paper, then lifts to show the printed quote behind you
 - `timeline-bar`: A big editing timeline runs behind and under you, clips snap in on every word while the playhead slices through
 - `stopwatch`: A huge chrome stopwatch behind your head sweeps and ticks in light, then stops dead on your word and the glass cracks
-- `spotlight-stage`: The room goes black, stage beams sweep through the haze and lock onto you as your word lights up in bulbs overhead
+- `spotlight-stage` (free): The room goes black, stage beams sweep through the haze and lock onto you as your word lights up in bulbs overhead
 
 # Shots, screens and maps
 
-These work on whole shots, not on one word. No face or cut-out is needed. Each is one command, and the result is a new video. `--still 1.2` draws one second of it as a picture, `--wide yes` is 16:9. Paid pack as well.
+These work on whole shots, not on one word. No face or cut-out is needed. Each is one command, and the result is a new video. `--still 1.2` draws one second of it as a picture, `--wide yes` is 16:9. The ones marked free need no pack.
 
 ## Charts
 
@@ -245,7 +245,7 @@ These work on whole shots, not on one word. No face or cut-out is needed. Each i
 
 ## Several shots at once
 
-**`before-after`**: A line slides over the picture: before on the left, after on the right. For: "before and after", "slider between the two versions", "show the difference"
+**`before-after`** (free): A line slides over the picture: before on the left, after on the right. For: "before and after", "slider between the two versions", "show the difference"
 
 `npx -y fluidcut before-after raw.mp4 edited.mp4`
 - `--words "Before,After"`: the two words, or none
@@ -262,7 +262,7 @@ These work on whole shots, not on one word. No face or cut-out is needed. Each i
 - `--hold 1.6`: the shortest time on one speaker
 - `--gap 6`: the line between them
 
-**`split-screen`**: Two to four shots at the same time, side by side or on top of each other. For: "split screen", "show these three at once", "two up", "four up"
+**`split-screen`** (free): Two to four shots at the same time, side by side or on top of each other. For: "split screen", "show these three at once", "two up", "four up"
 
 `npx -y fluidcut split-screen road.mp4 peak.mp4 bridge.mp4`
 - `--at 0.7`: the first shot fills the screen, at this second the others move in
@@ -666,7 +666,7 @@ These work on whole shots, not on one word. No face or cut-out is needed. Each i
 - `--ink #f3f2ee`: the words
 - `--font "Libre Caslon Display"`: the letters
 
-**`count-down`**: Big numbers count down inside a ring that runs out, over your shot or on a plain ground. For: "countdown", "three two one", "count me in"
+**`count-down`** (free): Big numbers count down inside a ring that runs out, over your shot or on a plain ground. For: "countdown", "three two one", "count me in"
 
 `npx -y fluidcut count-down clip.mp4 --from 3`
 - `--from 3`: the first number, 1 to 10
@@ -816,7 +816,7 @@ These work on whole shots, not on one word. No face or cut-out is needed. Each i
 - `--ink #111113`: the colour of your own messages
 - `--slow 1`: above 1 gives more time to read
 
-**`click-zoom`**: A screen recording on a plain ground that moves closer to every click and back out again. For: "zoom to the clicks", "screen recording with zooms", "product demo"
+**`click-zoom`** (free): A screen recording on a plain ground that moves closer to every click and back out again. For: "zoom to the clicks", "screen recording with zooms", "product demo"
 
 `npx -y fluidcut click-zoom screen.mp4 --clicks "2.1:30,40 5:72,60" --wide yes`
 - `--clicks "2.1:30,40"`: second:across,down in percent for every click
@@ -906,7 +906,7 @@ These work on whole shots, not on one word. No face or cut-out is needed. Each i
 - `--seconds 6`: how much of the videos to show; a shorter one stops on its last picture
 - `--wide yes`: sideways video, otherwise upright
 
-**`picture-in-picture`**: You fill the screen, then you move into a small window and the screen recording takes over. For: "picture in picture", "put me in the corner", "show my screen with me in a small window"
+**`picture-in-picture`** (free): You fill the screen, then you move into a small window and the screen recording takes over. For: "picture in picture", "put me in the corner", "show my screen with me in a small window"
 
 `npx -y fluidcut picture-in-picture screen.mp4 me.mp4 --wide yes`
 - `--at 1.4`: the second you shrink into the corner

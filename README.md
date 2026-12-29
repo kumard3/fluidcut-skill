@@ -41,7 +41,7 @@ codex plugin add fluidcut@fluidcut-tools
 
 This skill uses the [FluidCut npm package](https://www.npmjs.com/package/fluidcut). The cut and render run on your computer. Your coding agent may process transcripts and preview frames according to its own settings. For sensitive footage, check your agent's data settings first.
 
-Cutting, captions and three looks are free with the skill. Try Headline, Street or Quiet. The optional $7 one-time pack opens 31 looks in total and 175 effects. Your coding agent may have separate usage limits or fees. The hosted FluidCut editor uses separate credits.
+Cutting, captions, three looks (Headline, Street and Quiet) and 20 effects are free with the skill. The optional $7 one-time pack adds 28 more looks and 155 more effects. Your coding agent may have separate usage limits or fees. The hosted FluidCut editor uses separate credits.
 
 Activate a paid pack yourself in your terminal using the instructions in your purchase email. Keep the key out of agent chats and recordings.
 

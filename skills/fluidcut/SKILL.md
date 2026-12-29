@@ -7,9 +7,13 @@ description: Edit a talking video on this computer like a professional editor wo
 
 Video processing runs on this computer with `npx -y fluidcut`. It needs Node 20 or newer, ffmpeg and about 1 GB of free space. FluidCut renders locally. Your agent can process transcripts and preview frames. Optional stock searches and map lookups send search terms or place names to online services. The first run downloads two small speech models (330 MB together), and a browser if the computer has no Chrome.
 
+**In a sandbox (Codex, and some setups of other agents)** the internet, the folder `~/.cache/fluidcut` and Chrome are closed, so every command fails with `EPERM` or a network error. Ask to run `npx -y fluidcut` outside the sandbox from the first command on, and tell the user why in one line: it draws in Chrome on their own computer. If they can allow it for the whole session, suggest that.
+
+A command that runs for minutes is normal and prints `still working` every 30 seconds. Let it finish, and never start a second one beside it.
+
 The user should only have to say one sentence. You do the steps, and stop once to show the plan.
 
-Free: cutting, the plan, `study`, `demo`, `broll`, `shots`, `build` with plain shots, `check`, and the looks `headline`, `street` and `quiet`. The other 28 looks and all effects are in the paid pack. A command says so when something is locked (`is in the paid FluidCut pack`): tell the user once, name the closest look they have, and go on with that one. Never buy or activate anything. Use only the looks already available on this computer. If the user wants the paid pack, direct them to the instructions from their purchase to activate it privately in their own terminal. Never request, read, enter, store or display a license key. Check available looks with `npx -y fluidcut list`.
+Free: cutting, the plan, `study`, `demo`, `broll`, `shots`, `build` with plain shots, `check`, the looks `headline`, `street` and `quiet`, and 20 effects: `echo-outline`, `step-out`, `spot-color`, `halftone-pop`, `marquee-wall`, `split-flap`, `number-slam`, `photo-drop`, `wall-ink`, `clone-trail`, `paper-cutout`, `spotlight-stage`, `fill-captions`, `side-captions`, `marker-captions`, `click-zoom`, `before-after`, `split-screen`, `picture-in-picture`, `count-down`. The other 28 looks and 155 effects are in the paid pack. A command says so when something is locked (`is in the paid FluidCut pack`): tell the user once, name the closest look or effect they have, and go on with that one. Never buy or activate anything. Use only the looks already available on this computer. If the user wants the paid pack, direct them to the instructions from their purchase to activate it privately in their own terminal. Never request, read, enter, store or display a license key. Check available looks with `npx -y fluidcut list`.
 
 ## Source material
 
